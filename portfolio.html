@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfólio — Davison Silva</title>
+  <link rel="stylesheet" href="portfolio.css" />
+</head>
+
+<div id="modal-img" class="modal">
+  <span class="fechar">&times;</span>
+  <img class="modal-conteudo" id="img-ampliada">
+</div>
+
+<body>
+  <header class="header">
+    <img src="img/Sem Título-2.png" alt="">
+    
+  </header>
+
+  <main class="container">
+
+    <!-- GALERIA 1 -->
+    <section class="galeria">
+      <h2>Identidade visual — VITTA</h2>
+      <p class="descricao">
+        A Vitta é uma clínica de estética voltada ao bem-estar, autoestima e cuidados personalizados. Para este projeto, desenvolvi uma identidade visual completa que traduz a essência da marca: leveza, saúde e confiança.
+
+A construção do logotipo foi guiada por linhas suaves e formas orgânicas, reforçando a ideia de naturalidade e equilíbrio. A paleta de cores combina tons serenos e elegantes, escolhidos para transmitir segurança, acolhimento e uma sensação de ambiente profissional. A tipografia complementa o conceito com traços limpos e modernos, garantindo clareza e sofisticação em todas as aplicações.
+
+O projeto inclui logotipos, variações de marca, tipografia institucional, paleta cromática, aplicações em mockups e elementos de apoio. O resultado é uma identidade visual coesa, versátil e alinhada ao posicionamento de uma clínica que valoriza cuidado e qualidade em cada detalhe.
+      </p>
+
+      <div class="grid-imagens">
+        <img src="img/logos.jpg" alt="Projeto 1">
+        <img src="img/Prancheta 4.jpg" alt="Projeto 2">
+        <img src="img/Mockup.jpg" alt="Projeto 3">
+        <img src="img/Prancheta 6.jpg" alt="Projeto 4">
+        <img src="img/Prancheta 5.png" alt="Projeto 5">
+      </div>
+    </section>
+
+   
+
+  </main>
+
+  <script>
+  const modal = document.getElementById("modal-img");
+  const modalImg = document.getElementById("img-ampliada");
+  const fechar = document.querySelector(".fechar");
+
+  document.querySelectorAll(".grid-imagens img").forEach(img => {
+    img.onclick = () => {
+      modal.style.display = "block";
+      modalImg.src = img.src;
+    };
+  });
+
+  fechar.onclick = () => {
+    modal.style.display = "none";
+  };
+
+  window.onclick = event => {
+    if (event.target === modal) {
+      modal.style.display = "none";
+    }
+  };
+</script>
+
+
+  <footer class="footer">
+    <p>© 2025 — Davison Silva | Designer grafico</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,168 @@
+/* ======= RESET ======= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  color: #0f172a;
+  background: white;
+}
+
+/* ======= CABEÇALHO ======= */
+/* ======= HEADER RESPONSIVA ======= */
+
+/* Ajustes gerais */
+.header {
+  text-align: center;
+  padding: 40px 20px;
+  color: #fff;
+}
+
+.header img {
+  width: 20%;
+  height: auto;
+  max-height: 250px;
+  object-fit: contain;
+}
+
+/* ======= TABLETS ======= */
+@media (max-width: 900px) {
+  .header img {
+    width: 35%;
+    max-height: 220px;
+  }
+
+  .header h1 {
+    font-size: 1.8rem;
+  }
+}
+
+/* ======= CELULARES GRANDES ======= */
+@media (max-width: 600px) {
+  .header img {
+    width: 50%;
+    max-height: 200px;
+  }
+
+  .header h1 {
+    font-size: 1.6rem;
+  }
+
+  .header p {
+    font-size: 0.95rem;
+  }
+}
+
+/* ======= CELULARES PEQUENOS ======= */
+@media (max-width: 400px) {
+  .header img {
+    width: 60%;
+    max-height: 180px;
+  }
+
+  .header h1 {
+    font-size: 1.4rem;
+  }
+
+  .header p {
+    font-size: 0.9rem;
+  }
+}
+
+
+/* ======= CONTAINER PRINCIPAL ======= */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* ======= GALERIAS ======= */
+.galeria {
+  margin-bottom: 60px;
+}
+
+.galeria h2 {
+  font-size: 1.4rem;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.galeria .descricao {
+  color: #475569;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* ======= GRID DE IMAGENS ======= */
+.grid-imagens {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.grid-imagens img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  aspect-ratio: 4 / 3; /* controla o formato da imagem */
+}
+
+.grid-imagens img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+/* ======= RODAPÉ ======= */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #1c1c1c;
+  color: #cbd5e1;
+  font-size: 0.85rem;
+}
+
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 9999;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.8);
+}
+
+.modal-conteudo {
+  display: block;
+  margin: auto;
+  max-width: 90%;
+  max-height: 85%;
+  border-radius: 10px;
+}
+
+.fechar {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.fechar:hover {
+  color: #ccc;
+}
